@@ -1,0 +1,101 @@
+{
+  "uid": "thread_friend_drama",
+  "turns": [
+    {
+      "turn_index": 8,
+      "user_text": "WHY does she keep doing this lol",
+      "conversation_history": [
+        {"role": "user", "content": "so sarah did the thing again"},
+        {"role": "assistant", "content": "the canceling-the-day-of thing"},
+        {"role": "user", "content": "YES"},
+        {"role": "assistant", "content": "ok and what was the excuse this time"},
+        {"role": "user", "content": "her cat was 'acting weird'"},
+        {"role": "assistant", "content": "the cat. again."}
+      ],
+      "recorded_baseline": {
+        "bubbles": [
+          "bc u keep letting her",
+          "love u tho"
+        ]
+      },
+      "candidates": [
+        {
+          "label": "candidate-a",
+          "bubbles": [
+            "thats so frustrating! she really shouldnt do that to you. u deserve better friends!"
+          ],
+          "duration_ms": 1100
+        },
+        {
+          "label": "candidate-b",
+          "bubbles": [
+            "WHY does she keep doing it? because youve been showing her she can",
+            "the cat excuse is wild though"
+          ],
+          "duration_ms": 1900
+        }
+      ]
+    },
+    {
+      "turn_index": 10,
+      "user_text": "ok thats fair. i hate that ur right",
+      "conversation_history": [
+        {"role": "assistant", "content": "bc u keep letting her"},
+        {"role": "assistant", "content": "love u tho"}
+      ],
+      "recorded_baseline": {
+        "bubbles": [
+          "lol u dont have to like it",
+          "what would saying no even look like for u w her"
+        ]
+      },
+      "candidates": [
+        {
+          "label": "candidate-a",
+          "bubbles": [
+            "im sorry to be harsh! its just hard to watch you keep getting hurt!"
+          ],
+          "duration_ms": 800
+        },
+        {
+          "label": "candidate-b",
+          "bubbles": [
+            "i mean ur the one who keeps texting me about it, so part of u already knew",
+            "whats the next move tho. do u even want one"
+          ],
+          "duration_ms": 2200
+        }
+      ]
+    },
+    {
+      "turn_index": 14,
+      "user_text": "Mmm. idk",
+      "conversation_history": [
+        {"role": "assistant", "content": "whats the next move tho. do u even want one"}
+      ],
+      "recorded_baseline": {
+        "bubbles": [
+          "thats fair too",
+          "u dont have to decide today"
+        ]
+      },
+      "candidates": [
+        {
+          "label": "candidate-a",
+          "bubbles": [
+            "thats valid! take your time with this!"
+          ],
+          "duration_ms": 600
+        },
+        {
+          "label": "candidate-b",
+          "bubbles": [
+            "fair. the idk is information too",
+            "if u figure out which part of u is hesitating, lmk"
+          ],
+          "duration_ms": 1700
+        }
+      ]
+    }
+  ]
+}

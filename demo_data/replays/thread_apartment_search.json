@@ -1,0 +1,111 @@
+{
+  "uid": "thread_apartment_search",
+  "turns": [
+    {
+      "turn_index": 12,
+      "user_text": "ok i just toured the third one and i think this might be the one",
+      "conversation_history": [
+        {"role": "user", "content": "ugh apartment hunting is killing me"},
+        {"role": "assistant", "content": "lol how many have u seen now"},
+        {"role": "user", "content": "this is number three today"},
+        {"role": "assistant", "content": "ok and? whats the verdict on the first two"},
+        {"role": "user", "content": "first one had no light. second one was perfect except the kitchen was tiny"},
+        {"role": "assistant", "content": "tiny kitchen is a dealbreaker for u rn? or for like ever"},
+        {"role": "user", "content": "ever. i cook too much"},
+        {"role": "assistant", "content": "ok so kitchen-veto on number two. fair"}
+      ],
+      "recorded_baseline": {
+        "bubbles": [
+          "wait ok tell me everything",
+          "what made u walk in and feel it"
+        ]
+      },
+      "candidates": [
+        {
+          "label": "candidate-a",
+          "bubbles": [
+            "oooh!! tell me about it!"
+          ],
+          "duration_ms": 1200
+        },
+        {
+          "label": "candidate-b",
+          "bubbles": [
+            "ok spill. whats the kitchen situation this time and did the light pass"
+          ],
+          "duration_ms": 1800
+        }
+      ]
+    },
+    {
+      "turn_index": 14,
+      "user_text": "the kitchen is huge and the windows are insane. but its $200 over budget",
+      "conversation_history": [
+        {"role": "user", "content": "ugh apartment hunting is killing me"},
+        {"role": "assistant", "content": "lol how many have u seen now"},
+        {"role": "user", "content": "this is number three today"},
+        {"role": "assistant", "content": "ok and? whats the verdict on the first two"},
+        {"role": "user", "content": "first one had no light. second one was perfect except the kitchen was tiny"},
+        {"role": "assistant", "content": "tiny kitchen is a dealbreaker for u rn? or for like ever"},
+        {"role": "user", "content": "ever. i cook too much"},
+        {"role": "assistant", "content": "ok so kitchen-veto on number two. fair"},
+        {"role": "user", "content": "ok i just toured the third one and i think this might be the one"},
+        {"role": "assistant", "content": "wait ok tell me everything"},
+        {"role": "assistant", "content": "what made u walk in and feel it"}
+      ],
+      "recorded_baseline": {
+        "bubbles": [
+          "$200 over is not nothing but its also not crazy if the place actually checks both boxes",
+          "is the over-budget a hard line for u or a stretch line"
+        ]
+      },
+      "candidates": [
+        {
+          "label": "candidate-a",
+          "bubbles": [
+            "$200 isnt that bad honestly! the kitchen and windows sound amazing!"
+          ],
+          "duration_ms": 900
+        },
+        {
+          "label": "candidate-b",
+          "bubbles": [
+            "ok the kitchen and the windows are the exact two things u walked away from #1 and #2 about so this is kinda the universe handing u the answer",
+            "is the budget a hard ceiling or u been padding it"
+          ],
+          "duration_ms": 2100
+        }
+      ]
+    },
+    {
+      "turn_index": 18,
+      "user_text": "stretch line. i could probably swing it",
+      "conversation_history": [
+        {"role": "assistant", "content": "is the over-budget a hard line for u or a stretch line"}
+      ],
+      "recorded_baseline": {
+        "bubbles": [
+          "then this is a no-brainer right",
+          "or is something making u hesitate"
+        ]
+      },
+      "candidates": [
+        {
+          "label": "candidate-a",
+          "bubbles": [
+            "yes!! do it!! sounds perfect!"
+          ],
+          "duration_ms": 700
+        },
+        {
+          "label": "candidate-b",
+          "bubbles": [
+            "if u can swing it and it ticks every box that two months of touring didnt, then whats the hesitation",
+            "(genuinely asking, sometimes the hesitation is the real signal)"
+          ],
+          "duration_ms": 2400
+        }
+      ]
+    }
+  ]
+}
